@@ -1,10 +1,16 @@
 # Clack Plus
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/issues)
+
+[English](README.md) | **简体中文**
+
 一只住在桌面上的猫，你敲键盘它也跟着敲。
 
 macOS 13+ · Apple 芯片与 Intel · 约 1 MB · 无需账号、不收集数据
-
-[English](README.md)
 
 ## 下载
 

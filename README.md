@@ -1,10 +1,16 @@
 # Clack Plus
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/clack-plus-releases)](https://github.com/songoao25/clack-plus-releases/issues)
+
+**English** | [简体中文](README.zh-CN.md)
+
 A cat that lives on your desktop and types along with you.
 
 macOS 13+ · Apple Silicon & Intel · ~1 MB · no account, no telemetry
-
-[简体中文](README.zh-CN.md)
 
 ## Download
 
