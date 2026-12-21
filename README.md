@@ -61,3 +61,7 @@ The cat scene and artwork come from [Clack Clack](https://github.com/Chingyim/Cl
 - Not notarized, so the first launch needs the *Open Anyway* step.
 - Third-party meeting apps are not detected automatically; add them under *Settings → 用这些应用时* to hide the pet while they are in front.
 - Password detection is exact only with Accessibility permission; without it the system-wide secure-input flag is used.
+
+## License
+
+This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
