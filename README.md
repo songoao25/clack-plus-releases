@@ -64,4 +64,4 @@ The cat scene and artwork come from [Clack Clack](https://github.com/Chingyim/Cl
 
 ## License
 
-This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
+Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
